@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Army GD Mission 2027</string>
+    <string name="mission_banner_title">MANEESH ARMY GD – MISSION 2027</string>
+    <string name="notification_channel_name">Daily Mission &amp; Training Reminders</string>
+    <string name="notification_channel_desc">सुबह और शाम की ट्रेनिंग, पढ़ाई और नाइट रिपोर्ट रिमाइंडर</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Army GD Mission 2027",
+  "description": "Personal Indian Army Agniveer GD physical training, 1600m running tracker, adaptive study coach, and rally readiness planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
